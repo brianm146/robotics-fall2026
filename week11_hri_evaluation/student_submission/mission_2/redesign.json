@@ -1,0 +1,6 @@
+{
+  "case": "correction",
+  "phase": "WAIT_READY",
+  "message": "Might not have stopped on the green handover pad. Offering the {target} cup. Signal Ready to receive it only if I am on the green handover pad.",
+  "rationale": "The baseline event that prompted this change was \"Correction\" because the person should understand that they might not be able to receive the cup even if the robot has the correct cup in its tray if the robot has driven off course and finished somewhere else other than the green handover pad."
+}

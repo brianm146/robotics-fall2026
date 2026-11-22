@@ -1,0 +1,630 @@
+{
+  "state": {
+    "mode": "Shared autonomy with voice",
+    "scenario": "correction",
+    "phase": "WAIT_READY",
+    "position": 0,
+    "target": "red",
+    "held": "red",
+    "delivered": null,
+    "confirmed": true,
+    "checkpoint_seen": true,
+    "waiting_for_change": false,
+    "ros": true
+  },
+  "events": [
+    {
+      "seconds": 0,
+      "source": "voice",
+      "intended": "Bring me the blue cup",
+      "transcript": "bring me the blue cup",
+      "event": "REQUEST",
+      "target": "blue",
+      "decision": "select",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "IDLE",
+        "position": 0,
+        "target": null,
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "I understood blue. Say confirm or correct the cup.",
+      "ros_pose": [
+        9.327309469323185e-13,
+        -5.111771891918606e-24,
+        -9.091666732852611e-12
+      ],
+      "ros_distance_m": 0.0
+    },
+    {
+      "seconds": 21.66,
+      "source": "voice",
+      "intended": "Confirm",
+      "transcript": "confirm",
+      "event": "REVIEW",
+      "target": null,
+      "decision": "review",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Review the recognized permission before applying it. I understood blue. Say confirm or correct the cup.",
+      "ros_pose": [
+        9.327309466229672e-13,
+        -5.111771889106174e-24,
+        -9.091666678473137e-12
+      ],
+      "ros_distance_m": 0.0
+    },
+    {
+      "seconds": 24.18,
+      "source": "approval",
+      "intended": "",
+      "transcript": "",
+      "event": "CONFIRM",
+      "target": null,
+      "decision": "begin",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Retrieving the blue cup. You can cancel.",
+      "ros_pose": [
+        1.0175240858330722e-12,
+        -5.908696783341443e-24,
+        -9.682565387993456e-12
+      ],
+      "ros_distance_m": 0.0
+    },
+    {
+      "seconds": 27.85,
+      "source": "simulation",
+      "intended": "",
+      "transcript": "",
+      "event": "TICK",
+      "target": null,
+      "decision": "advance",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 1,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Retrieving the blue cup. You can cancel.",
+      "ros_pose": [
+        0.9048306074826911,
+        -4.804700415049827e-13,
+        -6.177017859907337e-12
+      ],
+      "ros_distance_m": 0.905
+    },
+    {
+      "seconds": 31.8,
+      "source": "simulation",
+      "intended": "",
+      "transcript": "",
+      "event": "TICK",
+      "target": null,
+      "decision": "advance",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 1,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 2,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": true,
+        "ros": true
+      },
+      "feedback": "Paused at the marked checkpoint. Give the correction or cancel as directed.",
+      "ros_pose": [
+        1.903425153752321,
+        -3.1914782193975633e-13,
+        -7.849702305370517e-12
+      ],
+      "ros_distance_m": 1.903
+    },
+    {
+      "seconds": 33.6,
+      "source": "voice",
+      "intended": "Actually bring me the red cup",
+      "transcript": "actually bring me the red cup",
+      "event": "CORRECT",
+      "target": "red",
+      "decision": "select",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 2,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": true,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "CONFIRM",
+        "position": 2,
+        "target": "red",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "I understood red. Say confirm or correct the cup.",
+      "ros_pose": [
+        1.904074724668365,
+        -3.241936778318186e-13,
+        -1.724907479747576e-11
+      ],
+      "ros_distance_m": 1.904
+    },
+    {
+      "seconds": 129.08,
+      "source": "voice",
+      "intended": "Confirm",
+      "transcript": "confirm",
+      "event": "REVIEW",
+      "target": null,
+      "decision": "review",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "CONFIRM",
+        "position": 2,
+        "target": "red",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "CONFIRM",
+        "position": 2,
+        "target": "red",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Review the recognized permission before applying it. I understood red. Say confirm or correct the cup.",
+      "ros_pose": [
+        1.9040747246695526,
+        -3.2419367785725203e-13,
+        -2.5530487519139685e-11
+      ],
+      "ros_distance_m": 1.904
+    },
+    {
+      "seconds": 133.07,
+      "source": "approval",
+      "intended": "",
+      "transcript": "",
+      "event": "CONFIRM",
+      "target": null,
+      "decision": "begin",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "CONFIRM",
+        "position": 2,
+        "target": "red",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 2,
+        "target": "red",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Retrieving the red cup. You can cancel.",
+      "ros_pose": [
+        1.9040747246696375,
+        -3.2419367785944363e-13,
+        -2.612157489949761e-11
+      ],
+      "ros_distance_m": 1.904
+    },
+    {
+      "seconds": 137.0,
+      "source": "simulation",
+      "intended": "",
+      "transcript": "",
+      "event": "TICK",
+      "target": null,
+      "decision": "advance",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 2,
+        "target": "red",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 3,
+        "target": "red",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Retrieving the red cup. You can cancel.",
+      "ros_pose": [
+        2.9037954970752695,
+        -1.2550460508738983e-12,
+        2.7078610331615503e-13
+      ],
+      "ros_distance_m": 2.904
+    },
+    {
+      "seconds": 137.25,
+      "source": "simulation",
+      "intended": "",
+      "transcript": "",
+      "event": "TICK",
+      "target": null,
+      "decision": "advance",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 3,
+        "target": "red",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 3,
+        "target": "red",
+        "held": "red",
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Retrieving the red cup. You can cancel.",
+      "ros_pose": [
+        2.904280779216882,
+        -1.2548801018768836e-12,
+        -9.107697175085341e-12
+      ],
+      "ros_distance_m": 2.904
+    },
+    {
+      "seconds": 143.5,
+      "source": "simulation",
+      "intended": "",
+      "transcript": "",
+      "event": "TICK",
+      "target": null,
+      "decision": "advance",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 3,
+        "target": "red",
+        "held": "red",
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 2,
+        "target": "red",
+        "held": "red",
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Retrieving the red cup. You can cancel.",
+      "ros_pose": [
+        2.0974507459214013,
+        -0.009386530190587506,
+        3.051335942414538
+      ],
+      "ros_distance_m": 3.714
+    },
+    {
+      "seconds": 147.45,
+      "source": "simulation",
+      "intended": "",
+      "transcript": "",
+      "event": "TICK",
+      "target": null,
+      "decision": "advance",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 2,
+        "target": "red",
+        "held": "red",
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 1,
+        "target": "red",
+        "held": "red",
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Retrieving the red cup. You can cancel.",
+      "ros_pose": [
+        1.0964069079848475,
+        0.0008886234670915745,
+        -3.132980252714497
+      ],
+      "ros_distance_m": 4.716
+    },
+    {
+      "seconds": 151.4,
+      "source": "simulation",
+      "intended": "",
+      "transcript": "",
+      "event": "TICK",
+      "target": null,
+      "decision": "advance",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 1,
+        "target": "red",
+        "held": "red",
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 0,
+        "target": "red",
+        "held": "red",
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Retrieving the red cup. You can cancel.",
+      "ros_pose": [
+        0.09708139808810949,
+        -8.618996203065902e-05,
+        3.1407637551706866
+      ],
+      "ros_distance_m": 5.715
+    },
+    {
+      "seconds": 151.65,
+      "source": "simulation",
+      "intended": "",
+      "transcript": "",
+      "event": "TICK",
+      "target": null,
+      "decision": "advance",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "EXECUTING",
+        "position": 0,
+        "target": "red",
+        "held": "red",
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "correction",
+        "phase": "WAIT_READY",
+        "position": 0,
+        "target": "red",
+        "held": "red",
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Might not have stopped on the green handover pad. Offering the red cup. Signal Ready to receive it only if I am on the green handover pad.",
+      "ros_pose": [
+        0.09626512846350642,
+        -8.551289620213102e-05,
+        3.140762625455417
+      ],
+      "ros_distance_m": 5.716
+    }
+  ],
+  "start": 1795380014.6776972,
+  "finished": 1795380178.1746469,
+  "opened": 1795379954.8732538,
+  "entered": 1795380166.3286054,
+  "redesign": {
+    "case": "correction",
+    "phase": "WAIT_READY",
+    "message": "Might not have stopped on the green handover pad. Offering the {target} cup. Signal Ready to receive it only if I am on the green handover pad.",
+    "rationale": "The baseline event that prompted this change was \"Correction\" because the person should understand that they might not be able to receive the cup even if the robot has the correct cup in its tray if the robot has driven off course and finished somewhere else other than the green handover pad."
+  },
+  "ros": {
+    "pose": [
+      0.09626512846350642,
+      -8.551289620213102e-05,
+      3.140762625455417
+    ],
+    "distance_m": 5.716,
+    "topic": "/odom",
+    "backend": "ROS 2 / Gazebo"
+  },
+  "outcome": "Incomplete handover",
+  "elapsed": 223.3,
+  "controller_elapsed": 163.5,
+  "inputs": 6,
+  "end_note": "The reason the attempt was unsuccessful is because as the robot was returning with the red cup in its tray, it drove off course away from the green handover pad and finished off to the side without being on the green handover pad."
+}
