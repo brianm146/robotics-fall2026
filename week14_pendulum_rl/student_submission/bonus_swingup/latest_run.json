@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "saved_at": "2026-12-18T23:27:27",
+  "activity": "bonus_swingup",
+  "algorithm": "Q-learning",
+  "observations": [
+    "cart_position",
+    "pole_angle",
+    "pole_angular_velocity",
+    "cos_theta"
+  ],
+  "actions": [
+    -20.0,
+    -2.0,
+    0.0,
+    2.0,
+    20.0
+  ],
+  "reward_function": "1 x alive each step + 1 x cart position + 1 x pole angle",
+  "episodes": 400,
+  "evaluation": {
+    "steps": 107,
+    "cartpole_score": 107.0,
+    "shaped_reward": 11.32515415898775
+  }
+}

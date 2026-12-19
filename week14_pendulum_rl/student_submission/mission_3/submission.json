@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "mission": "mission_3",
+  "timestamp": "2026-12-18T23:25:21",
+  "student": {
+    "name": "Brian Mai",
+    "student_id": "BRIAN.MAI74@login.cuny.edu",
+    "section": "01"
+  },
+  "algorithm": "Q-learning",
+  "observations": [
+    "animal_distance",
+    "cart_position",
+    "pole_angle",
+    "pole_angular_velocity",
+    "cos_theta",
+    "cart_velocity"
+  ],
+  "actions": [
+    -10.0,
+    -1.0,
+    0.0,
+    1.0,
+    10.0
+  ],
+  "reward_function": "1 x alive each step + 1 x cart position + 1 x pole angle",
+  "settings": {
+    "episodes": 500,
+    "max_steps": 300,
+    "learning_rate": 0.2,
+    "gamma": 0.99,
+    "epsilon": 0.8,
+    "epsilon_min": 0.05,
+    "seed": 7,
+    "q_bins_per_feature": 8,
+    "pole_length": 0.5,
+    "ethical_exploration": true,
+    "animal_position": 0.0,
+    "animal_radius": 0.18
+  },
+  "metrics": {
+    "steps": 160,
+    "mean_abs_cart_fraction": 0.4871
+  },
+  "explanations": {
+    "reward": "I chose this reward function because I thought that the agent would learn faster if it rewarded an upright pole with a pole angle of 0 a lot because this would teach the agent that this behavior is desired. Also, I thought that the agent would benefit from getting rewarded for staying alive and keeping the pendulum from losing balance.",
+    "observation": "I chose these observations because I thought that the pole angle, pole angular velocity, and cos(theta) would help provide the needed information for the agent to keep the pole balanced while both the cart position and cart velocity can help the agent avoid collisions with the animal, maintaining a good position. Also, I thought that having the distance to the animal can help the agent with avoiding contact with the animal.",
+    "action": "I chose these actions because I thought that initially, the agent can learn faster with larger forces of -10 and +10, while not being too high at -15 and +15 where it may struggle to learn and then can use smaller forces of -1 and +1 in order to slowly balance itself out without having to overshoot itself. Finally, the zero-force would allow it to remain balanced without moving when it has achieved a state in which it needs to do so.",
+    "policy_map": "The preferred push and state value tells me what my agent has learned about when it comes to what it thinks is the best action to perform and state to be in depending on the given pole angle and pole angular velocity. For example, my agent only prefers to apply a large positive force whenever the pole angle is greater than 0 and the pole angular velocity is between 0 and 1. Also, my agent has learned that the best state to be in is one where the pole angle and pole angular velocity is close to 0, meaning that the pole is fully balanced."
+  },
+  "activity_gifs": []
+}
